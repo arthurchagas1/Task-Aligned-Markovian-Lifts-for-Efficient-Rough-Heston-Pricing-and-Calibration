@@ -1,0 +1,5 @@
+m=1: solver N=1000 grade=2.0; candidates ['tal_ood_ht.npy']; chosen tal_ood_ht.npy: 1.00
+m=2: solver N=1000 grade=2.0; candidates ['tal_ood_ht.npy']; chosen tal_ood_ht.npy: 1.00
+m=3: solver N=1000 grade=2.0; candidates ['tal_ood_ht.npy']; chosen tal_ood_ht.npy: 1.00
+m=4: solver N=2000 grade=2.0; candidates ['tal_ood_ht.npy', 'tal_ood_ht_signed.npy']; chosen tal_ood_ht.npy: 0.56, tal_ood_ht_signed.npy: 0.44
+m=6: solver N=2000 grade=2.0; candidates ['tal_ood_ht.npy', 'tal_ood_ht_signed.npy']; chosen tal_ood_ht.npy: 0.30, tal_ood_ht_signed.npy: 0.70

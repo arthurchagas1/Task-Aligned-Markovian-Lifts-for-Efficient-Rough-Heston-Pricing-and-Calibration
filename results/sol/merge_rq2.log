@@ -1,0 +1,6 @@
+m=1: solver N=1000; chosen tal_rq2_ht: 0.36, tal_rq2_ht_signed: 0.18, tal_rq2_ht_fromSOL: 0.46; signed (a negative weight) 0.00; median val loss tal_rq2_ht 1.062e-06, tal_rq2_ht_signed 1.072e-06, tal_rq2_ht_fromSOL 1.020e-06 -> final 1.020e-06
+m=2: solver N=1000; chosen tal_rq2_ht: 0.33, tal_rq2_ht_signed: 0.00, tal_rq2_ht_fromSOL: 0.67; signed (a negative weight) 0.00; median val loss tal_rq2_ht 2.298e-10, tal_rq2_ht_signed 7.892e-09, tal_rq2_ht_fromSOL 1.930e-10 -> final 1.920e-10
+m=3: solver N=2000; chosen tal_rq2_ht: 0.00, tal_rq2_ht_signed: 0.00, tal_rq2_ht_cont: 0.00, tal_rq2_ht_fromSOL: 1.00; signed (a negative weight) 0.00; median val loss tal_rq2_ht 1.425e-10, tal_rq2_ht_signed 1.428e-10, tal_rq2_ht_cont 1.214e-10, tal_rq2_ht_fromSOL 1.221e-13 -> final 1.221e-13
+m=4: solver N=2000; chosen tal_rq2_ht_cont: 0.00, tal_rq2_ht_signed46: 0.00, tal_rq2_ht_fromSOL: 1.00; signed (a negative weight) 0.00; median val loss tal_rq2_ht_cont 1.786e-12, tal_rq2_ht_signed46 1.336e-12, tal_rq2_ht_fromSOL 6.556e-16 -> final 6.556e-16
+m=6: solver N=3000; chosen tal_rq2_ht_cont6: 0.00, tal_rq2_ht_signed46: 0.01, tal_rq2_ht_fromSOL: 0.99; signed (a negative weight) 0.01; median val loss tal_rq2_ht_cont6 5.717e-13, tal_rq2_ht_signed46 1.352e-15, tal_rq2_ht_fromSOL 6.469e-18 -> final 6.469e-18
+saved tal_rq2_htsol.npy (37s)

@@ -1,0 +1,11 @@
+SOL+       m=1: first-order RMS (bps) median 1.2421  neg-weight 0.00  CPU s/config median 0.0
+SOL+       m=2: first-order RMS (bps) median 0.0220  neg-weight 0.00  CPU s/config median 0.1
+SOL+       m=3: first-order RMS (bps) median 0.0005  neg-weight 0.00  CPU s/config median 0.2
+SOL+       m=4: first-order RMS (bps) median 0.0000  neg-weight 0.00  CPU s/config median 0.6
+SOL+       m=6: first-order RMS (bps) median 0.0000  neg-weight 0.00  CPU s/config median 1.2
+SOL-signed m=1: first-order RMS (bps) median 1.2421  neg-weight 0.00  CPU s/config median 0.0
+SOL-signed m=2: first-order RMS (bps) median 0.0220  neg-weight 0.00  CPU s/config median 0.2
+SOL-signed m=3: first-order RMS (bps) median 0.0005  neg-weight 0.00  CPU s/config median 0.3
+SOL-signed m=4: first-order RMS (bps) median 0.0000  neg-weight 0.00  CPU s/config median 0.6
+SOL-signed m=6: first-order RMS (bps) median 0.0000  neg-weight 0.02  CPU s/config median 0.7
+done (0.8 min)

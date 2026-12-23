@@ -1,0 +1,8 @@
+device cuda:0
+reference task prices ready (0s)
+valid configs 150/150; train N=2000, val N=2000
+m=4: solver N=2000 grade=2.0
+m=4 init=BL2: med val loss 1.366e-11 -> 2.392e-15 (322s)
+m=6: solver N=3000 grade=2.0
+m=6 init=BL2: med val loss 1.342e-14 -> 3.069e-18 (681s)
+done (1003s)

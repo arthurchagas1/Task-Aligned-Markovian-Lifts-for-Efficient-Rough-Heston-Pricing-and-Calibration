@@ -1,0 +1,6 @@
+SOL+ ood m=1: first-order RMS (bps) median 3.1252  CPU s/cell median 0.0
+SOL+ ood m=2: first-order RMS (bps) median 0.0864  CPU s/cell median 0.1
+SOL+ ood m=3: first-order RMS (bps) median 0.0056  CPU s/cell median 0.2
+SOL+ ood m=4: first-order RMS (bps) median 0.0003  CPU s/cell median 0.5
+SOL+ ood m=6: first-order RMS (bps) median 0.0000  CPU s/cell median 1.2
+done (0.1 min)

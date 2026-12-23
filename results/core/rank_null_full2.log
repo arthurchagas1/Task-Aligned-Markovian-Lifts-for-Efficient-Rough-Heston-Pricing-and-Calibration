@@ -1,0 +1,15 @@
+   H   T              family  eps=0.01  eps=0.001  eps=0.0001  eps=1e-05
+0.15 0.5      task (pricing)       2.0        3.0         4.0        5.0
+0.15 0.5 operator (all L2 g)       9.0       15.0        22.0       28.0
+0.15 0.5           gp (l=1T)       2.0        3.0         5.0        6.0
+0.15 0.5         gp (l=0.3T)       3.0        5.0         6.0        8.0
+0.15 0.5         gp (l=0.1T)       4.0        6.0         8.0       11.0
+
+median over (H,T):
+                     eps=0.01  eps=0.001  eps=0.0001  eps=1e-05
+family                                                         
+gp (l=0.1T)               4.0        6.0         8.0       11.0
+gp (l=0.3T)               3.0        5.0         6.0        8.0
+gp (l=1T)                 2.0        3.0         5.0        6.0
+operator (all L2 g)       9.0       15.0        22.0       28.0
+task (pricing)            2.0        3.0         4.0        5.0

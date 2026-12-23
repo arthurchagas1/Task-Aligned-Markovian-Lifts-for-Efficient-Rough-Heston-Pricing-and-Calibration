@@ -1,0 +1,6 @@
+  gpu cos 512 N 256: Adams 67.355 ms/smile (batch 18), lift m=4 0.6564 ms/smile
+  gpu cos 512 N 1024: Adams 132.494 ms/smile (batch 4), lift m=4 2.5851 ms/smile
+  gpu cos 512 N 4096: Adams 2041.206 ms/smile (batch 1), lift m=4 10.0441 ms/smile
+  gpu cos 160 N 256: Adams 4.197 ms/smile (batch 30), lift m=4 0.6564 ms/smile
+  gpu cos 160 N 1024: Adams 33.491 ms/smile (batch 15), lift m=4 2.5683 ms/smile
+  gpu cos 160 N 4096: Adams 660.154 ms/smile (batch 3), lift m=4 10.2832 ms/smile

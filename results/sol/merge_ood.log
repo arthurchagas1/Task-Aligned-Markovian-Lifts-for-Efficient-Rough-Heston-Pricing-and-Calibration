@@ -1,0 +1,6 @@
+m=1: solver N=1000; chosen tal_ood_ht: 0.72, tal_ood_ht_fromSOL: 0.28; signed (a negative weight) 0.00; median val loss tal_ood_ht 7.615e-06, tal_ood_ht_fromSOL 7.592e-06 -> final 7.580e-06
+m=2: solver N=1000; chosen tal_ood_ht: 0.34, tal_ood_ht_fromSOL: 0.66; signed (a negative weight) 0.00; median val loss tal_ood_ht 3.264e-09, tal_ood_ht_fromSOL 3.072e-09 -> final 3.007e-09
+m=3: solver N=1000; chosen tal_ood_ht: 0.02, tal_ood_ht_fromSOL: 0.98; signed (a negative weight) 0.00; median val loss tal_ood_ht 1.223e-09, tal_ood_ht_fromSOL 2.256e-11 -> final 2.164e-11
+m=4: solver N=2000; chosen tal_ood_ht: 0.06, tal_ood_ht_signed: 0.02, tal_ood_ht_fromSOL: 0.92; signed (a negative weight) 0.00; median val loss tal_ood_ht 5.808e-11, tal_ood_ht_signed 6.817e-11, tal_ood_ht_fromSOL 6.762e-14 -> final 6.762e-14
+m=6: solver N=2000; chosen tal_ood_ht: 0.16, tal_ood_ht_signed: 0.42, tal_ood_ht_fromSOL: 0.42; signed (a negative weight) 0.40; median val loss tal_ood_ht 1.748e-11, tal_ood_ht_signed 7.713e-13, tal_ood_ht_fromSOL 1.020e-12 -> final 5.866e-13
+saved tal_ood_htsol.npy (25s)

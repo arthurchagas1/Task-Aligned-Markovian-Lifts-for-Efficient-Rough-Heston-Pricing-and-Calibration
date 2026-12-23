@@ -1,0 +1,8 @@
+device cuda:0
+reference task prices ready (0s)
+valid configs 150/150; train N=3000, val N=3000
+continuation start: tal_rq2_ht_cont.npy m=4
+m=6: solver N=3000 grade=2.0
+m=6 init=BL2+: med val loss 2.149e-08 -> 7.712e-12 (3604s)
+m=6 init=CONT: med val loss 1.229e-07 -> 1.164e-12 (3829s)
+done (7434s)

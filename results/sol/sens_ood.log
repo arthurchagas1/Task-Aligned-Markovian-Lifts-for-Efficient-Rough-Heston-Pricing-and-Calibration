@@ -1,0 +1,8 @@
+ood: 50 cells x 24 tasks; N=1600 for 0, N=4800 for 50 (base check at 1600: 0.0182 task-strikes off)
+  N=4800: grid 20/81 (7234s)
+  N=4800: grid 40/81 (13629s)
+  N=4800: grid 60/81 (19478s)
+  N=4800: grid 80/81 (22388s)
+N=4800 group done (22514s)
+dropped task-strikes (base check): 0.0000 in 0 cells; masked 0.2457; max |y| 0.225
+done (22514s)

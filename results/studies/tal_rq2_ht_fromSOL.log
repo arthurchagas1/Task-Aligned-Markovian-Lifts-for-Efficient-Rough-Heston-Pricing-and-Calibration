@@ -1,0 +1,14 @@
+device cuda:0
+reference task prices ready (0s)
+valid configs 150/150; train N=1000, val N=1000
+m=1: solver N=1000 grade=2.0
+m=1 init=FILE: med val loss 1.137e-06 -> 1.020e-06 (116s)
+m=2: solver N=1000 grade=2.0
+m=2 init=FILE: med val loss 2.327e-10 -> 1.930e-10 (240s)
+m=3: solver N=2000 grade=2.0
+m=3 init=FILE: med val loss 4.146e-13 -> 1.221e-13 (987s)
+m=4: solver N=2000 grade=2.0
+m=4 init=FILE: med val loss 2.733e-13 -> 6.556e-16 (1384s)
+m=6: solver N=3000 grade=2.0
+m=6 init=FILE: med val loss 5.835e-14 -> 6.469e-18 (3432s)
+done (6160s)

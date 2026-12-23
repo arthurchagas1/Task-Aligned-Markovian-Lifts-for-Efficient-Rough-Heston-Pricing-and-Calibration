@@ -1,0 +1,6 @@
+# versions used for the paper (Python 3.12.3); newer versions are expected to work
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.3
+mpmath==1.3.0        # admissibility check only
+torch==2.12.0        # CUDA build for the GPU stages; the CPU build is enough for tools/

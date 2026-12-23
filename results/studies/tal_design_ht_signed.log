@@ -1,0 +1,9 @@
+device cuda:0
+reference task prices ready (0s)
+masking non-finite task references: 0.0003 train / 0.0009 val
+valid configs 143/143; train N=1000, val N=1000
+m=3: solver N=1000 grade=2.0
+m=3 init=BL2: med val loss 1.318e-08 -> 1.178e-10 (334s)
+m=4: solver N=2000 grade=2.0
+m=4 init=BL2: med val loss 2.313e-10 -> 1.487e-12 (962s)
+done (1297s)

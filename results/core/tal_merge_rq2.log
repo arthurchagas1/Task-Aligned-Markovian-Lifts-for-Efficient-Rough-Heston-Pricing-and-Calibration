@@ -1,0 +1,5 @@
+m=1: solver N=1000 grade=1.0; candidates ['tal_rq2_ht.npy', 'tal_rq2_ht_signed.npy']; chosen tal_rq2_ht.npy: 0.65, tal_rq2_ht_signed.npy: 0.35
+m=2: solver N=1000 grade=1.0; candidates ['tal_rq2_ht.npy', 'tal_rq2_ht_signed.npy']; chosen tal_rq2_ht.npy: 0.93, tal_rq2_ht_signed.npy: 0.07
+m=3: solver N=2000 grade=2.0; candidates ['tal_rq2_ht_cont.npy']; chosen tal_rq2_ht_cont.npy: 1.00
+m=4: solver N=2000 grade=2.0; candidates ['tal_rq2_ht_cont.npy', 'tal_rq2_ht_signed46.npy']; chosen tal_rq2_ht_cont.npy: 0.45, tal_rq2_ht_signed46.npy: 0.55
+m=6: solver N=3000 grade=2.0; candidates ['tal_rq2_ht_cont6.npy', 'tal_rq2_ht_signed46.npy']; chosen tal_rq2_ht_cont6.npy: 0.11, tal_rq2_ht_signed46.npy: 0.89

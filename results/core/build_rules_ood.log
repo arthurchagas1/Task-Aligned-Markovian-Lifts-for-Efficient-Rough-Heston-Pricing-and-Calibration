@@ -1,0 +1,6 @@
+rules for 50 configs in 760s -> rules_ood.npy
+m=1: median rel-L2[0,T] BL2=0.8054 BL2+=0.8054 OL2+=0.8054 L2-opt(paper)=0.8091 L1-opt(paper)=0.8331 geometric(paper)=0.8439 | BL2 neg-weight frac 0.00 | time(s) BL2=0.001 OL2+=0.053 L2-opt(paper)=1.473
+m=2: median rel-L2[0,T] BL2=0.7652 BL2+=0.7652 OL2+=0.6787 L2-opt(paper)=0.7939 L1-opt(paper)=0.8182 geometric(paper)=0.7562 | BL2 neg-weight frac 0.00 | time(s) BL2=0.007 OL2+=1.938 L2-opt(paper)=1.574
+m=3: median rel-L2[0,T] BL2=0.7248 BL2+=0.7248 OL2+=0.5827 L2-opt(paper)=0.7297 L1-opt(paper)=0.7405 geometric(paper)=0.7141 | BL2 neg-weight frac 0.00 | time(s) BL2=0.088 OL2+=10.077 L2-opt(paper)=1.521
+m=4: median rel-L2[0,T] BL2=0.6916 BL2+=0.6916 OL2+=0.5066 L2-opt(paper)=0.7157 L1-opt(paper)=0.7287 geometric(paper)=0.6957 | BL2 neg-weight frac 0.04 | time(s) BL2=0.177 OL2+=21.434 L2-opt(paper)=1.518
+m=6: median rel-L2[0,T] BL2=0.6311 BL2+=0.6311 OL2+=0.4488 L2-opt(paper)=0.7230 L1-opt(paper)=0.7375 geometric(paper)=0.6712 | BL2 neg-weight frac 0.76 | time(s) BL2=0.397 OL2+=58.992 L2-opt(paper)=1.544

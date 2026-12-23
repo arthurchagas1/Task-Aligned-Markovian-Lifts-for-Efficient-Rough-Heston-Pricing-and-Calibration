@@ -1,0 +1,1 @@
+H=0.15 T=0.5: numerical rank of task sensitivities eps=0.01:2 eps=0.001:3 eps=0.0001:4 eps=1e-05:5

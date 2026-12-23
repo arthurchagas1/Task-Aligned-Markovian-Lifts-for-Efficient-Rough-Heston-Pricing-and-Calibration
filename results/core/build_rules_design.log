@@ -1,0 +1,6 @@
+rules for 143 configs in 1536s -> rules_design.npy
+m=1: median rel-L2[0,T] BL2=0.4116 BL2+=0.4116 OL2+=0.4116 | BL2 neg-weight frac 0.00 | time(s) BL2=0.001 OL2+=0.078
+m=2: median rel-L2[0,T] BL2=0.3459 BL2+=0.3459 OL2+=0.2437 | BL2 neg-weight frac 0.00 | time(s) BL2=0.010 OL2+=3.470
+m=3: median rel-L2[0,T] BL2=0.2671 BL2+=0.2671 OL2+=0.1577 | BL2 neg-weight frac 0.00 | time(s) BL2=0.100 OL2+=9.250
+m=4: median rel-L2[0,T] BL2=0.2206 BL2+=0.2206 OL2+=0.1075 | BL2 neg-weight frac 0.34 | time(s) BL2=0.202 OL2+=20.473
+m=6: median rel-L2[0,T] BL2=0.1522 BL2+=0.1522 OL2+=0.0552 | BL2 neg-weight frac 0.71 | time(s) BL2=0.410 OL2+=51.202

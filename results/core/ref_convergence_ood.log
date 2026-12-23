@@ -1,0 +1,18 @@
+device cuda:0
+frac cos160 x1 done (3s)
+frac cos160 x2 done (5s)
+frac cos160 x4 done (11s)
+frac cos160 x8 done (27s)
+frac cos256 x1 done (31s)
+frac cos256 x2 done (35s)
+frac cos256 x4 done (49s)
+frac cos256 x8 done (90s)
+sinc N800 done (91s)
+sinc N1600 done (93s)
+sinc N3200 done (98s)
+sinc N6400 done (105s)
+Adams self-convergence (cos256/12): x1-x8 med 0.2267 q90 1.8181 max 4069.9449 | x4-x8 med 0.0160 q90 0.1209 max 0.9091
+COS effect at x8: c160 vs c256 med 175.8797 q90 224.5024 max 296.8503
+default ref (c160 x1) vs best Adams med 175.8736 q90 229.9802 max 4069.9449
+sinc self-convergence 3200-6400 med 0.0093 q90 0.0399 max 0.1067
+Adams x8 vs sinc N6400 (independent) med 0.0059 q90 0.0614 max 0.5172

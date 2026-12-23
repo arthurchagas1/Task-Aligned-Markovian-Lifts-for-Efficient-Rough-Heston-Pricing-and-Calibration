@@ -1,0 +1,14 @@
+rq2 m=1 task-aligned (new)         n=  150  negative weight   0.0%
+rq2 m=2 task-aligned (new)         n=  150  negative weight   0.0%
+rq2 m=3 task-aligned (new)         n=  150  negative weight   0.0%
+rq2 m=4 task-aligned (new)         n=  150  negative weight   0.0%
+rq2 m=6 task-aligned (new)         n=  150  negative weight   0.7% | of these on (0,T]: K>=0 100% K'<=0 100% l>=0 100% l'<=0 100% -> admissible 100.0% (on (0,100T] 0.0%); identity ok 100%
+ood m=1 task-aligned (new)         n=   50  negative weight   0.0%
+ood m=2 task-aligned (new)         n=   50  negative weight   0.0%
+ood m=3 task-aligned (new)         n=   50  negative weight   0.0%
+ood m=4 task-aligned (new)         n=   50  negative weight   0.0%
+ood m=6 task-aligned (new)         n=   50  negative weight  40.0% | of these on (0,T]: K>=0 100% K'<=0 100% l>=0 100% l'<=0 100% -> admissible 100.0% (on (0,100T] 0.0%); identity ok 100%
+rq2 m=1 amortised (new)            n=  150  negative weight   0.0%
+rq2 m=2 amortised (new)            n=  150  negative weight   0.0%
+rq2 m=3 amortised (new)            n=  150  negative weight   0.0%
+rq2 m=4 amortised (new)            n=  150  negative weight   0.0%

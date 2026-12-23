@@ -1,0 +1,8 @@
+device cuda:0
+frac x1 (15s)
+frac x2 (59s)
+sinc N3200 (62s)
+sinc N6400 (69s)
+masked strikes: 22.5% (price < 1e-07)
+uncertainty u (bps, valid strikes): med 0.0174 q90 0.0513 max 0.2505
+paper's default reference (COS160/L10, 1x) vs certified, valid strikes: med 1.2098 q90 8.3075 max 4072.6595

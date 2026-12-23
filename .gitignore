@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# licensed market data: never commit
+data/spx/*.csv
+data/spx/*.zip
+# outputs derived from the licensed panel (scripts/40_spx.sh, 40_spx_sol.sh): never commit
+results/**/spx_*
+results/**/eval_spx*
+results/**/ref_certified_spx*
+results/**/rules_spx*
+results/**/rules_mkt_design*
+results/**/build_rules_mkt*
+results/**/tal_mkt_design*
+results/**/tal_merge_mkt_design*
+results/**/taltasks_mkt_design*
+results/**/sens_mkt_design*
+results/**/sol_mkt_design*
+results/**/merge_mkt_design*
+results/**/bl2_mkt_design*
+results/**/e1_*
+results/**/admissibility.out
+# third-party code fetched by scripts/00_fetch_bl2.sh (no upstream licence)
+external/bb_approximations/
+# regenerated tables (the frozen copy is in reference/)
+results/tables/

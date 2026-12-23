@@ -1,0 +1,24 @@
+device cuda:0
+reference task prices ready (0s)
+price floor 1e-07: masking 0.246 train / 0.238 val task-strikes
+valid configs 50/50; train N=1000, val N=1000
+m=1: solver N=1000 grade=2.0
+m=1 init=BL2+: med val loss 1.577e-04 -> 7.615e-06 (68s)
+m=1 init=OL2+: med val loss 1.577e-04 -> 7.615e-06 (72s)
+m=2: solver N=1000 grade=2.0
+m=2 init=BL2+: med val loss 2.337e-06 -> 1.830e-08 (104s)
+m=2 init=OL2+: med val loss 6.459e-05 -> 1.888e-05 (105s)
+m=2 init=CONT: med val loss 3.071e-04 -> 3.264e-09 (105s)
+m=3: solver N=1000 grade=2.0
+m=3 init=BL2+: med val loss 1.203e-07 -> 1.223e-09 (184s)
+m=3 init=OL2+: med val loss 7.671e-05 -> 2.606e-05 (190s)
+m=3 init=CONT: med val loss 1.212e-05 -> 2.681e-09 (189s)
+m=4: solver N=2000 grade=2.0
+m=4 init=BL2+: med val loss 2.410e-09 -> 5.993e-11 (580s)
+m=4 init=OL2+: med val loss 1.534e-05 -> 7.494e-06 (607s)
+m=4 init=CONT: med val loss 5.016e-06 -> 8.968e-10 (583s)
+m=6: solver N=2000 grade=2.0
+m=6 init=BL2+: med val loss 2.052e-07 -> 4.301e-11 (1085s)
+m=6 init=OL2+: med val loss 9.972e-06 -> 8.298e-06 (1079s)
+m=6 init=CONT: med val loss 1.496e-06 -> 2.826e-11 (1498s)
+done (6449s)

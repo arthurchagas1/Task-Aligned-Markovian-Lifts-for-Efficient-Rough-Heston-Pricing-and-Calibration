@@ -1,0 +1,13 @@
+design: 143 cells x 24 tasks; N=1600 for 104, N=4800 for 39 (base check at 1600: 0.0150 task-strikes off)
+  N=1600: grid 20/81 (2732s)
+  N=1600: grid 40/81 (4563s)
+  N=1600: grid 60/81 (6635s)
+  N=1600: grid 80/81 (8625s)
+N=1600 group done (8705s)
+  N=4800: grid 20/81 (10711s)
+  N=4800: grid 40/81 (12127s)
+  N=4800: grid 60/81 (13763s)
+  N=4800: grid 80/81 (15488s)
+N=4800 group done (15578s)
+dropped task-strikes (base check): 0.0003 in 1 cells; masked 0.0003; max |y| 0.096
+done (15578s)

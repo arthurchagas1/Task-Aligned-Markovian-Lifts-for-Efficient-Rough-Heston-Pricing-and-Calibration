@@ -1,0 +1,10 @@
+device cuda:0
+reference task prices ready (129s)
+valid configs 150/150; train N=1000, val N=1000
+m=1 init=BL2+: med val loss 4.700e-06 -> 1.062e-06 (90s)
+m=1 init=OL2+: med val loss 4.700e-06 -> 1.062e-06 (93s)
+m=2 init=BL2+: med val loss 3.478e-07 -> 8.359e-09 (154s)
+m=2 init=OL2+: med val loss 1.692e-06 -> 2.404e-10 (151s)
+m=3 init=BL2+: med val loss 1.370e-08 -> 1.484e-10 (292s)
+m=3 init=OL2+: med val loss 7.265e-07 -> 3.024e-08 (298s)
+m=4 init=BL2+: med val loss 2.852e-10 -> 4.362e-12 (555s)

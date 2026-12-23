@@ -1,0 +1,5 @@
+m=1: solver N=1000; chosen tal_design_ht_multi: 0.41, tal_design_ht_fromSOL: 0.59; signed (a negative weight) 0.00; median val loss tal_design_ht_multi 8.528e-07, tal_design_ht_fromSOL 8.571e-07 -> final 8.322e-07
+m=2: solver N=1000; chosen tal_design_ht_multi: 0.51, tal_design_ht_fromSOL: 0.49; signed (a negative weight) 0.00; median val loss tal_design_ht_multi 1.916e-10, tal_design_ht_fromSOL 1.907e-10 -> final 1.815e-10
+m=3: solver N=1000; chosen tal_design_ht_multi: 0.02, tal_design_ht_fromSOL: 0.98; signed (a negative weight) 0.00; median val loss tal_design_ht_multi 1.051e-10, tal_design_ht_fromSOL 1.534e-13 -> final 1.534e-13
+m=4: solver N=2000; chosen tal_design_ht_multi: 0.01, tal_design_ht_fromSOL: 0.99; signed (a negative weight) 0.00; median val loss tal_design_ht_multi 1.867e-12, tal_design_ht_fromSOL 5.904e-16 -> final 5.904e-16
+saved tal_design_htsol.npy (9s)

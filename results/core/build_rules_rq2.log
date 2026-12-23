@@ -1,0 +1,6 @@
+rules for 150 configs in 565s -> rules_rq2.npy
+m=1: median rel-L2[0,T] BL2=0.4211 BL2+=0.4211 OL2+=0.4211 L2-opt(paper)=0.4238 L1-opt(paper)=0.4640 geometric(paper)=0.5261 | BL2 neg-weight frac 0.00 | time(s) BL2=0.001 OL2+=0.120 L2-opt(paper)=2.124
+m=2: median rel-L2[0,T] BL2=0.3550 BL2+=0.3550 OL2+=0.2518 L2-opt(paper)=0.3152 L1-opt(paper)=0.3368 geometric(paper)=0.4488 | BL2 neg-weight frac 0.00 | time(s) BL2=0.011 OL2+=4.731 L2-opt(paper)=1.935
+m=3: median rel-L2[0,T] BL2=0.2759 BL2+=0.2759 OL2+=0.1642 L2-opt(paper)=0.2562 L1-opt(paper)=0.2610 geometric(paper)=0.3576 | BL2 neg-weight frac 0.00 | time(s) BL2=0.136 OL2+=13.135 L2-opt(paper)=1.801
+m=4: median rel-L2[0,T] BL2=0.2290 BL2+=0.2290 OL2+=0.1127 L2-opt(paper)=0.2637 L1-opt(paper)=0.3020 geometric(paper)=0.2989 | BL2 neg-weight frac 0.25 | time(s) BL2=0.262 OL2+=27.321 L2-opt(paper)=1.847
+m=6: median rel-L2[0,T] BL2=0.1605 BL2+=0.1605 OL2+=0.0585 L2-opt(paper)=0.2270 L1-opt(paper)=0.2478 geometric(paper)=0.2344 | BL2 neg-weight frac 0.80 | time(s) BL2=0.535 OL2+=62.120 L2-opt(paper)=1.956

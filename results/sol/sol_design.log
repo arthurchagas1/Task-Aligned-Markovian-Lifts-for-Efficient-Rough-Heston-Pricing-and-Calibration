@@ -1,0 +1,5 @@
+SOL+ design m=1: first-order RMS (bps) median 1.1096  CPU s/cell median 0.0
+SOL+ design m=2: first-order RMS (bps) median 0.0214  CPU s/cell median 0.1
+SOL+ design m=3: first-order RMS (bps) median 0.0006  CPU s/cell median 0.1
+SOL+ design m=4: first-order RMS (bps) median 0.0000  CPU s/cell median 0.3
+done (0.1 min)

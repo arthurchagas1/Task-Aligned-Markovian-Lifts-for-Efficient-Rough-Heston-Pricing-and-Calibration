@@ -1,0 +1,7 @@
+N=1600: task-strikes off by > 0.05 bp: 0.0056; recompute 26 configs at N=4800
+  grid 20/81 (722s)
+  grid 40/81 (1389s)
+  grid 60/81 (2055s)
+  grid 80/81 (2722s)
+after repair: dropped task-strikes 0.0000 (configs affected 0); max |y| 0.0935
+done (2767s)
